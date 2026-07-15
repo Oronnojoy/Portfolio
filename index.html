@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joy'S Future World | Grow Your Business Online</title>
+    <meta name="description" content="Professional social media marketing services including Meta Ads, content planning, business setup, and Google My Business management. Grow your brand online.">
+    <meta name="keywords" content="social media marketing, Meta Ads, content marketing, Google My Business, business growth">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="nav-logo">
+                <i class="fas fa-rocket"></i>
+                <span>Joy'S Future World</span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span><span></span><span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#packages" class="nav-link">Packages</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                        <i class="fas fa-sun"></i>
+                    </button>
+                    <a href="admin.html" class="btn btn-sm" target="_blank"><i class="fas fa-lock"></i> Admin</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-badge">Trusted by 50+ Businesses</span>
+            <h1 class="hero-title">
+                <span class="text-gradient">Dominate</span> Social Media<br>
+                <span class="typed-text"></span><span class="cursor">&nbsp;</span>
+            </h1>
+            <p class="hero-subtitle">We craft data-driven social media strategies that turn followers into loyal customers. From brand setup to ad management — we handle it all.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary btn-lg">Get Free Consultation</a>
+                <a href="#portfolio" class="btn btn-outline btn-lg">View Our Work</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="200">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Campaigns Run</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="3">0</span><span class="stat-plus">K+</span>
+                    <span class="stat-label">Leads Generated</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services section-padding" id="services">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge">What We Offer</span>
+                <h2>Comprehensive <span class="text-gradient">Marketing</span> Services</h2>
+                <p>End-to-end social media solutions designed to build your brand and drive measurable results.</p>
+            </div>
+            <div class="services-grid" id="servicesGrid"></div>
+        </div>
+    </section>
+
+    <section class="packages section-padding" id="packages">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge">Pricing Plans</span>
+                <h2>Choose Your <span class="text-gradient">Growth</span> Package</h2>
+                <p>Flexible packages designed for businesses at every stage — from startup to scale-up.</p>
+            </div>
+            <div class="packages-grid" id="packagesGrid"></div>
+        </div>
+    </section>
+
+    <section class="portfolio section-padding" id="portfolio">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge">Case Studies</span>
+                <h2>Our <span class="text-gradient">Success</span> Stories</h2>
+                <p>Real results for real businesses. See how we've helped our clients grow.</p>
+            </div>
+            <div class="portfolio-grid" id="portfolioGrid"></div>
+        </div>
+    </section>
+
+    <section class="testimonials section-padding" id="testimonials">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge">Testimonials</span>
+                <h2>What Our <span class="text-gradient">Clients</span> Say</h2>
+                <p>Hear directly from the businesses we've helped transform.</p>
+            </div>
+            <div class="testimonials-carousel" id="testimonialsCarousel">
+                <div class="testimonials-track" id="testimonialsTrack"></div>
+                <button class="carousel-btn carousel-prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn carousel-next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+    </section>
+
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image fade-in">
+                    <div class="about-image-wrapper" style="background-image: url('assets/about-us.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                </div>
+                <div class="about-content fade-in">
+                    <span class="section-badge">About Us</span>
+                    <h2>We Build <span class="text-gradient">Brands</span> That Matter</h2>
+                    <p>Joy'S Future World is a dedicated team of digital strategists, content creators, and ad specialists passionate about helping businesses thrive in the digital landscape.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-bullseye"></i>
+                            <div><h4>Data-Driven</h4><p>Every decision backed by analytics</p></div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-lightbulb"></i>
+                            <div><h4>Creative Excellence</h4><p>Stand out with premium content</p></div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-handshake"></i>
+                            <div><h4>Results Focused</h4><p>ROI is our primary metric</p></div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Let's Work Together</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge">Get In Touch</span>
+                <h2>Ready to <span class="text-gradient">Grow</span> Your Business?</h2>
+                <p>Fill out the form below and we'll get back to you within 24 hours.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info fade-in">
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Email Us</h4>
+                        <a href="mailto:Joydepmallick@gmail.com">Joydepmallick@gmail.com</a>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-phone"></i>
+                        <h4>Call Us</h4>
+                        <a href="tel:+8801813100283">+880 1813-100283</a>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fab fa-google"></i>
+                        <h4>Google Business</h4>
+                        <p>Find us on Google My Business</p>
+                    </div>
+                    <div class="contact-social">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form fade-in" id="contactForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="formName">Your Name</label>
+                            <input type="text" id="formName" placeholder="John Doe" required>
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="formEmail">Email Address</label>
+                            <input type="email" id="formEmail" placeholder="john@example.com" required>
+                            <span class="form-error"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="formPhone">Phone Number</label>
+                        <input type="tel" id="formPhone" placeholder="+880 1XXX-XXXXXX">
+                    </div>
+                    <div class="form-group">
+                        <label for="formService">Service Interested In</label>
+                        <select id="formService">
+                            <option value="">Select a service...</option>
+                            <option value="social-growth">Social Media Growth</option>
+                            <option value="business-setup">Professional Business Setup</option>
+                            <option value="meta-ads">Meta Ads Management</option>
+                            <option value="pixel-setup">Pixel Setup</option>
+                            <option value="content-planning">Content Planning</option>
+                            <option value="gmb-setup">Google My Business Setup</option>
+                            <option value="content-design">Social Media Content Design</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="formMessage">Your Message</label>
+                        <textarea id="formMessage" rows="5" placeholder="Tell us about your project..." required></textarea>
+                        <span class="form-error"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-rocket"></i>
+                        <span>Joy'S Future World</span>
+                    </div>
+                    <p>Your trusted partner for social media growth, ad management, and digital brand building.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#hero">Home</a>
+                    <a href="#services">Services</a>
+                    <a href="#packages">Packages</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <a href="#services">Social Media Growth</a>
+                    <a href="#services">Business Setup</a>
+                    <a href="#services">Meta Ads</a>
+                    <a href="#services">Content Planning</a>
+                    <a href="#services">GMB Setup</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> Joydepmallick@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +880 1813-100283</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Joy'S Future World</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Joy'S Future World. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
